@@ -92,9 +92,7 @@ address a { display: inline-block; margin-right: 10px; text-underline-offset: 4p
 }
 
 .case-detail { padding-block: clamp(28px, 5vw, 64px); }
-.case-back { color: var(--teal); text-underline-offset: 4px; }
 .case-detail h1 {
-  margin-top: 18px;
   font-size: clamp(30px, 5vw, 52px);
   overflow-wrap: anywhere;
 }
